@@ -29,6 +29,7 @@ radius : 20cm
 PI*radius^2
 ```
 
+
 ## Functions
 
 You can use default
@@ -37,6 +38,12 @@ You can use default
 ```sh
 abs(-23) + log(123)
 ```
+### Constants
+
+| Variable name | Value                      |
+| ------------- | -------------------------- |
+| E             | 2.718281828459045235360287 |
+| PI            | 3.141592653589793238462645 |
 
 ## Units
 

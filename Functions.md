@@ -1,5 +1,3 @@
-# Functions
-
 | Description       | Function | Example     |
 | ----------------- | -------- | ----------- |
 | Square root       | sqrt     | sqrt(4)     |

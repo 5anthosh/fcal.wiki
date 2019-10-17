@@ -1,8 +1,4 @@
 
-_V 0.2.0_
-
-- [ ] add phrases for plural units
-
 _v 0.3.0_
 
 - [ ] infinity
@@ -10,7 +6,7 @@ _v 0.3.0_
 - [ ] complex numbers
 
 **🎉 Finished**
-
+- [x] add phrases for plural units
 - [x] add bias to allow units like temperature
 - [x] Better error reporting
 - [x] Expontial in numbers

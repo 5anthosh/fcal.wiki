@@ -7,7 +7,7 @@ Welcome to the fcal wiki!
 | -------------- | -------- | --------------------------- | ------------------------------- |
 | Addition       | +        | PLUS, AND, WITH, ADD        | `1 + 24`, `1 plus 3 plus 5`     |
 | Subtraction    | -        | MINUS, SUBTRACT, WITHOUT    | `0.234 - 3.14`, `23 without 10` |
-| Multiplication | \*       | TIMES, x, MULTIPLIEDBY, MUL | `1234 * 100`, `6665.01 MUL 001` |
+| Multiplication | \*       | TIMES, MULTIPLIEDBY, MUL | `1234 * 100`, `6665.01 MUL 001` |
 | Division       | /        | DIVIDE, DIVIDEBY            | `(1+23)/(0.01)`                 |
 | Power          | ^        | POW                         | `2 ^ 2 ^ 2 pow 23`              |
 | Modulus        | mod      |                             | `134 mod 13`                    |

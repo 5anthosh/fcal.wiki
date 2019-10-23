@@ -8,6 +8,7 @@ _v 0.3.0_
 - [ ] complex numbers
 
 **🎉 Finished**
+- [x] various number system
 - [x] add phrases for plural units
 - [x] add bias to allow units like temperature
 - [x] Better error reporting

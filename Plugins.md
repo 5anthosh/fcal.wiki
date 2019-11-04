@@ -44,7 +44,7 @@ Fcal.UseUnits(unit);
 
 You can add new function to fcal using UseFunction. You need to provide function name , no of arguments it will take and function body
 
-it will take two arguments, env is environment of fcal through which you can get local variables and other functions. Args will be passed in second argument
+Function body will take two arguments, env is environment of fcal through which you can get local variables and other functions. Args will give access to function arguments
 
 ```js
 const func = function(env, args) {
@@ -52,5 +52,7 @@ const func = function(env, args) {
 };
 Fcal.UseFunction("random", 1, func);
 ```
+
+Return type of the function should always be Fcal.Type
 
 > Use `-1` to specify no limit on number of arguments the function will take

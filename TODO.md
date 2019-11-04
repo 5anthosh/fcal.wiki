@@ -1,12 +1,12 @@
 
 _v 0.3.0_
 - [ ] central phrase register to avoid duplicates
-- [ ] Allow writing extensions
 - [ ] Support callback in units to get ratios for live updates
 - [ ] multiply in parenthesis
 - [ ] complex numbers
 
 **🎉 Finished**
+- [x] Allow writing extensions
 - [x] infinity
 - [x] various number system
 - [x] add phrases for plural units

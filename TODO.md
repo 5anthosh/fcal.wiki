@@ -1,11 +1,11 @@
 
 _v 0.3.0_
 - [ ] central phrase register to avoid duplicates
-- [ ] Support callback in units to get ratios for live updates
 - [ ] multiply in parenthesis
 - [ ] complex numbers
 
 **🎉 Finished**
+- [x] Support callback in units to get ratios for live updates
 - [x] Allow writing extensions
 - [x] infinity
 - [x] various number system

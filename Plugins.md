@@ -48,11 +48,11 @@ Function body will take two arguments, env is environment of fcal through which 
 
 ```js
 const func = function(env, args) {
-  return Type.BNumber.New(math.random() * args[0]);
+  return math.random();
 };
-Fcal.UseFunction("random", 1, func);
+Fcal.UseFunction("random", 0, func);
 ```
 
-Return type of the function should always be Fcal.Type
+Return type of the function can be Fcal.Type, number or Decimal
 
 > Use `-1` to specify no limit on number of arguments the function will take

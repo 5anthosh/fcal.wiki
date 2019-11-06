@@ -1,6 +1,6 @@
 
 _v 0.4.0_
-- [ ] number system conversion
+- [x] number system conversion
 - [ ] write extension for currency and cryto currency conversion
 - [ ] central phrase register to avoid duplicates
 

@@ -2,7 +2,7 @@
 _v 0.4.0_
 - [x] number system conversion
 - [ ] write extension for currency and cryto currency conversion
-- [ ] central phrase register to avoid duplicates
+- [x] central phrase register to avoid duplicates
 
 **🎉 Finished**
 - [x] Support callback in units to get ratios for live updates

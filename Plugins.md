@@ -50,7 +50,7 @@ Function body will take two arguments, env is environment of fcal through which 
 const func = function(env, args) {
   return math.random();
 };
-Fcal.UseFunction("random", 0, func);
+Fcal.UseFunction(new FcalFunction("random", 0, func));
 ```
 
 Return type of the function can be Fcal.Type, number or Decimal

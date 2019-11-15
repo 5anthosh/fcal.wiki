@@ -7,11 +7,13 @@ You can add new unit type to existing Unit using its unit ID, for that you need 
 Ratio of base unit type usually is 1 scalar value .
 
 ```js
-Fcal.UseUnit(
-  new Unit(Unit.TIMEID, 2592000, "month", ["month", "months"])
-    .Singular("month")
-    .Plural("months")
-);
+Fcal.UseUnit({
+  id: Unit.TIMEID,
+  ratio: 2592000,
+  phrases: ["month", "months"],
+  singular: "month",
+  plural: "months"
+});
 ```
 
 We can also set singular and plural of unit type for value formatting
@@ -21,23 +23,35 @@ To add new Unit
 ```js
 const units = [];
 
-units.push(
-  new Unit("CONTENT", 1, "char", ["char", "chars"])
-    .Singular("character")
-    .Plural("characters")
-);
-units.push(
-  new Unit("CONTENT", 5, "word", ["word", "words"])
-    .Singular("word")
-    .Plural("words")
-);
-units.push(
-  new Unit("CONTENT", 100, "page", ["page", "pages"])
-    .Singular("page")
-    .Plural("pages")
-);
+const id = "CONTENT";
+units.push({
+  id: id,
+  ratio: 1,
+  type: "char",
+  phrases: ["char", "chars"],
+  singular: "character",
+  plural: "characters"
+});
 
-Fcal.UseUnits(unit);
+units.push({
+  id: id,
+  ratio: 5,
+  type: "word",
+  phrases: ["word", "words"],
+  singular: "word",
+  plural: "words"
+});
+
+units.push({
+  id: id,
+  ratio: 100,
+  type: "page",
+  phrases: ["page", "pages"],
+  singular: "page",
+  plural: "pages"
+});
+
+Fcal.UseUnits(units);
 ```
 
 ## Custom functions
@@ -48,11 +62,13 @@ Function body will take two arguments, env is environment of fcal through which 
 
 ```js
 const func = function(env, args) {
-  return math.random();
+  return Math.random();
 };
-Fcal.UseFunction(new FcalFunction("random", 0, func));
+
+Fcal.UseFunction({ name: "random", arity: 0, func: func });
 ```
 
 Return type of the function can be Fcal.Type, number or Decimal
 
-> Use `-1` to specify no limit on number of arguments the function will take
+> Use `-1` to specify no limit on number of arguments the function will take.
+> Max argument limit is 254

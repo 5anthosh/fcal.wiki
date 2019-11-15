@@ -31,7 +31,7 @@
 | Nanosecond  | nsec, nanosecond, nanoseconds   |
 | Microsecond | msec, microsecond, microseconds |
 | Seconds     | sec, second                     |
-| minutes     | min, minute                     |
+| minutes     | minute                          |
 | hours       | hr, hour                        |
 | Days        | day                             |
 | Week        | week, weeks                     |

@@ -67,6 +67,7 @@ you can convert one unit into another. Fcal will automatically convert units to 
 23day in sec
 100min + 34sec + 1day + 10% of 100 day
 ```
+you can find supported units here [Units](https://github.com/5anthosh/fcal/wiki/Units)
 
 ## Number System
 
@@ -77,6 +78,7 @@ You can convert one number system into another
 0b1011 + 0xac
 ```
 
+<<<<<<< HEAD
 you can find supported units here [Units](https://github.com/5anthosh/fcal/wiki/Units)
 
 ## Scales
@@ -86,3 +88,6 @@ You can scale to the number literal
 ```
 45 B
 ```
+=======
+
+>>>>>>> 817cb4db2da8fb32eb19ea69d1814fc68e3c8623

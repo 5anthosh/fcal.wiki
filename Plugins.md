@@ -78,7 +78,7 @@ The return type of the function can be Fcal.Type, number or Decimal
 You can also define constants in Fcal whose value can not be replaced.
 
 ```js
-Fcal, useConstants({ newConstant: 123 });
+Fcal.useConstants({ newConstant: 123 });
 ```
 
 ## Converters
@@ -103,5 +103,5 @@ Fcal.useConverter("incre", a => {
 To add custom scales to Fcal , use `setScales` function
 
 ```javascript
-Fcal, useScales({ tens: 10 });
+Fcal.useScales({ tens: 10 });
 ```

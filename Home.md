@@ -24,20 +24,20 @@ Welcome to the fcal wiki!
 | as, in                 | Unit or number system conversion                 |               |
 | \*, / , mod, of        | Multiplication, division, modulus and percentage | left to right |
 | +, -                   | Addition and subtraction                         | left to right |
-| <, >, <=, >=, <==, >== | Caparison                                        | left to right |
+| <, >, <=, >=, <==, >== | Camparison                                       | left to right |
 | ==, !=, ===, !==       | Equality                                         | left to right |
 | =                      | Assignment                                       | right to left |
 
 ### Percentage operation
 
-For general percentage operations like adding or subtracting percent of value, you can do
+For general percentage operations like adding or subtracting the per cent of value, you can do
 `12 + 24%`, `1230 - 23.23%`
 
 ## Variables
 
 You can declare variables using `=` or `:` operator, you can also reassign them
 
-> please note that you can't use variable names which is being used for phrases in operations and units
+> please note that you can't use variable names which are being used for phrases in operations and units
 
 ```sh
 radius : 20cm
@@ -52,7 +52,7 @@ PI*radius^2
 | PI            | 3.141592653589793238462645 |
 | PI2           | 6.2831853071795864769      |
 
-You can use default
+You can use the default
 [functions](https://github.com/5anthosh/fcal/wiki/Functions)
 
 ```sh

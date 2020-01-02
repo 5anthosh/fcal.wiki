@@ -14,17 +14,19 @@ Welcome to the fcal wiki!
 
 ### Operator precedence rule in Fcal
 
-| Operators       | Meaning                                          | Association   |
-| --------------- | ------------------------------------------------ | ------------- |
-| ()              | Parentheses                                      |               |
-| log()           | Function call                                    |               |
-| 34 cm , 45 cm   | Unit suffix                                      |               |
-| ^               | Exponent                                         | right to left |
-| +x, -x          | Unary                                            | right to left |
-| as, in          | Unit or number system conversion                 |               |
-| \*, / , mod, of | Multiplication, division, modulus and percentage | left to right |
-| +, -            | Addition and subtraction                         | left to right |
-| =               | Assignment                                       | right to left |
+| Operators              | Meaning                                          | Association   |
+| ---------------------- | ------------------------------------------------ | ------------- |
+| ()                     | Parentheses                                      |               |
+| log()                  | Function call                                    |               |
+| 34 cm , 45 cm          | Unit suffix                                      |               |
+| ^                      | Exponent                                         | right to left |
+| +x, -x, !x             | Unary                                            | right to left |
+| as, in                 | Unit or number system conversion                 |               |
+| \*, / , mod, of        | Multiplication, division, modulus and percentage | left to right |
+| +, -                   | Addition and subtraction                         | left to right |
+| <, >, <=, >=, <==, >== | Caparison                                        | left to right |
+| ==, !=, ===, !==       | Equality                                         | left to right |
+| =                      | Assignment                                       | right to left |
 
 ### Percentage operation
 
@@ -49,8 +51,6 @@ PI*radius^2
 | E             | 2.718281828459045235360287 |
 | PI            | 3.141592653589793238462645 |
 | PI2           | 6.2831853071795864769      |
-
-## Functions
 
 You can use default
 [functions](https://github.com/5anthosh/fcal/wiki/Functions)
@@ -78,3 +78,11 @@ You can convert one number system into another
 ```
 
 you can find supported units here [Units](https://github.com/5anthosh/fcal/wiki/Units)
+
+## Scales
+
+You can scale to the number literal
+
+```
+45 B
+```

@@ -1,10 +1,11 @@
+_v 0.5.0_
 
-_v 0.4.0_
-- [x] number system conversion
 - [ ] write extension for currency and cryto currency conversion
-- [x] central phrase register to avoid duplicates
 
 **🎉 Finished**
+
+- [x] central phrase register to avoid duplicates
+- [x] number system conversion
 - [x] Support callback in units to get ratios for live updates
 - [x] Allow writing extensions
 - [x] infinity
@@ -12,7 +13,7 @@ _v 0.4.0_
 - [x] add phrases for plural units
 - [x] add bias to allow units like temperature
 - [x] Better error reporting
-- [x] Expontial in numbers
+- [x] Exponential in numbers
 - [x] tests for functions
 - [x] functions
 - [x] allow digits in variable names

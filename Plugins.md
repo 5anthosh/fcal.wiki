@@ -72,3 +72,36 @@ Return type of the function can be Fcal.Type, number or Decimal
 
 > Use `-1` to specify no limit on number of arguments the function will take.
 > Max argument limit is 254
+
+## Constants
+
+You can also define constants in Fcal whose value can not be replaced.
+
+```js
+Fcal, useConstants({ newConstant: 123 });
+```
+
+## Converters
+
+Converter convert one value into another , It is just function takes single argument and convert it into another value or type
+
+```javascript
+Fcal.useConverter("incre", a => {
+  a.n = a.n.add(1);
+  return a;
+});
+```
+
+#### To use converter in expression
+
+```typescript
+45 cm as incre
+```
+
+## Scales
+
+To add custom scales to Fcal , use `setScales` function
+
+```javascript
+Fcal, useScales({ tens: 10 });
+```

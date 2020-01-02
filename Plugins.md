@@ -1,10 +1,10 @@
-You can add more custom units and function via fcal api
+You can add more custom units and function via fcal API
 
 ## Custom units
 
-You can add new unit type to existing Unit using its unit ID, for that you need to provide ratio to its base unit ratio, in this case it will be seconds.
+You can add a new unit type to the existing Unit using its unit ID, for that you need to provide ratio to its base unit ratio, in this case, it will be seconds.
 
-Ratio of base unit type usually is 1 scalar value .
+The ratio of the base unit type usually is 1 scalar value.
 
 ```js
 Fcal.UseUnit({
@@ -56,9 +56,9 @@ Fcal.UseUnits(units);
 
 ## Custom functions
 
-You can add new function to fcal using UseFunction. You need to provide function name , no of arguments it will take and function body
+You can add new functionality to fcal using UseFunction. You need to provide function name, no of arguments it will take and function body
 
-Function body will take two arguments, env is environment of fcal through which you can get local variables and other functions. Args will give access to function arguments
+Function body will take two arguments, env is the environment of fcal through which you can get local variables and other functions. Args will give access to function arguments
 
 ```js
 const func = function(env, args) {
@@ -68,9 +68,9 @@ const func = function(env, args) {
 Fcal.UseFunction({ name: "random", arity: 0, func: func });
 ```
 
-Return type of the function can be Fcal.Type, number or Decimal
+The return type of the function can be Fcal.Type, number or Decimal
 
-> Use `-1` to specify no limit on number of arguments the function will take.
+> Use `-1` to specify no limit on the number of arguments the function will take.
 > Max argument limit is 254
 
 ## Constants
@@ -83,7 +83,7 @@ Fcal, useConstants({ newConstant: 123 });
 
 ## Converters
 
-Converter convert one value into another , It is just function takes single argument and convert it into another value or type
+Converter convert one value into another, It is just function takes a single argument and convert it into another value or type
 
 ```javascript
 Fcal.useConverter("incre", a => {

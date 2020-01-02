@@ -83,11 +83,8 @@ you can find supported units here [Units](https://github.com/5anthosh/fcal/wiki/
 
 ## Scales
 
-You can scale to the number literal
+You use scales in the number literal
 
 ```
 45 B
 ```
-=======
-
->>>>>>> 817cb4db2da8fb32eb19ea69d1814fc68e3c8623
